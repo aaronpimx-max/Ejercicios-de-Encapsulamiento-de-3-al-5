@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Simulador de bateria", "Simulador de bateria\Simulador de bateria.csproj", "{7E117BC4-9929-414B-99BF-50895C410543}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7E117BC4-9929-414B-99BF-50895C410543}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E117BC4-9929-414B-99BF-50895C410543}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E117BC4-9929-414B-99BF-50895C410543}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E117BC4-9929-414B-99BF-50895C410543}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45AC4EE2-2E23-4E1C-BD42-2F79D151798B}
+	EndGlobalSection
+EndGlobal
